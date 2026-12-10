@@ -9,7 +9,7 @@ The Sports Content Studio plans to move video editing from freelancers to an in-
 
 ## Key facts
 - Status: agreed in principle. Tom Reyes to confirm after the August trial. (Source: sources/2026-07-15-notes-halden-signoff.md)
-- Reason: freelance editors were slow in the two months before July 2026. (Source: sources/2026-07-15-notes-halden-signoff.md)
+- Context: the same meeting noted freelance editors were slow in the two months before 2026-07-15. (Source: sources/2026-07-15-notes-halden-signoff.md)
 
 ## Links
 - [Tom Reyes](../people/tom-reyes.md): decision owner

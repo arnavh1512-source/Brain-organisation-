@@ -1,0 +1,4 @@
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+I found 12 problems in the Brain: 5 high, 5 medium and 2 low. The worst are three wrong facts: Kestrel deal value 125,000 instead of 120,000, Halden start date 2026-08-15 instead of 2026-08-01, and Priya Nair's job title.
+There are also 5 business risks, the biggest being the Brightwater renewal with no update for 206 days. One item is marked "I'm not sure": the Kestrel contract date.
+Log: `logs/brain-check-2026-12-10.md`

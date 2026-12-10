@@ -10,8 +10,8 @@ The Northwind Media unit that makes video and matchday content for sports clubs 
 ## Key facts
 - Formed on 2026-02-01. (Source: sources/2026-01-12-email-org-update.md)
 - Led by Tom Reyes, Head of Sports Content Studio. (Source: sources/2026-01-12-email-org-update.md)
-- Client: Halden FC. (Source: sources/2026-11-30-deals-export.csv)
-- Moving video editing in-house is under discussion. (Source: sources/2026-07-15-notes-halden-signoff.md)
+- Client: Halden FC. The deal was signed off by Tom Reyes, Head of Sports Content Studio. (Source: sources/2026-07-15-notes-halden-signoff.md)
+- Moving video editing in-house: agreed in principle; Tom Reyes to confirm after the August trial. (Source: sources/2026-07-15-notes-halden-signoff.md)
 
 ## Links
 - [Tom Reyes](../people/tom-reyes.md): unit head
@@ -24,7 +24,6 @@ The Northwind Media unit that makes video and matchday content for sports clubs 
 ## Source
 - sources/2026-01-12-email-org-update.md
 - sources/2026-07-15-notes-halden-signoff.md
-- sources/2026-11-30-deals-export.csv
 
 Last checked: 2026-12-01
-Confidence: high. Every fact matches a source.
+Confidence: medium. No source names Halden as a unit client outright; it follows from who signed it off.
