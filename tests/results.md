@@ -40,7 +40,7 @@
 
 | Weakness seen in v1 | Change in v2 | Result in v2 |
 |---|---|---|
-| The totals in its own log did not add up (it said 74 facts and 73 facts in different places), and it then tried to edit the log after writing it | Keep a per-page tally, check that matched + findings + not sure = checked, and write the log once | Totals add up (65 + 8 + 0 = 73). No edit afterwards. |
+| The totals in its own log did not add up (its breakdown listed 11 items for "the other 10" facts), and it then tried to edit the log after writing it | Keep a per-page tally, check that matched + findings + not sure = checked, and write the log once | Totals add up (65 + 8 + 0 = 73). No edit afterwards. |
 | Misspelled client name rated **low** | Severity rule: a misspelled client or person name is **medium** because it breaks search | Rated medium |
 | Business risks mixed into the notes | Separate "Business risks (not data errors)" section | 5 risks listed apart from the data errors |
 | Cross-page checks happened by chance | An explicit cross-page table per person, client and deal | 17 rows of evidence that a reviewer can audit |

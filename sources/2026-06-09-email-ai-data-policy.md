@@ -12,6 +12,6 @@ Hi all,
 
 Tom and I agreed today: **no client data goes into public or personal AI tools.** Use only the company Workspace accounts we have approved.
 
-This matters now because the new Kestrel Energy Drinks contract has a confidentiality clause.
+This matters now because the Kestrel Energy Drinks contract we are about to sign has a confidentiality clause.
 
 Maya

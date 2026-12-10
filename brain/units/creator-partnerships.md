@@ -10,7 +10,7 @@ The Northwind Media unit that runs brand campaigns with creators. It manages the
 ## Key facts
 - Formed on 2026-02-01. (Source: sources/2026-01-12-email-org-update.md)
 - Led by Maya Okafor, Head of Creator Partnerships. (Source: sources/2026-01-12-email-org-update.md)
-- Clients: Brightwater Running Co. and Kestrel Energy Drinks. (Source: sources/2026-11-30-deals-export.csv)
+- Clients: Brightwater Running Co. and Kestrel Energy Drinks. (Source: sources/2026-03-01-contract-brightwater-spring.md, sources/2026-06-20-contract-kestrel-series.md)
 - Minimum price for a new creator campaign is GBP 30,000. (Source: sources/2026-04-22-notes-pricing.md)
 
 ## Links
@@ -25,7 +25,8 @@ The Northwind Media unit that runs brand campaigns with creators. It manages the
 ## Source
 - sources/2026-01-12-email-org-update.md
 - sources/2026-04-22-notes-pricing.md
-- sources/2026-11-30-deals-export.csv
+- sources/2026-03-01-contract-brightwater-spring.md
+- sources/2026-06-20-contract-kestrel-series.md
 
 Last checked: 2026-12-01
 Confidence: high. Every fact matches a source.
