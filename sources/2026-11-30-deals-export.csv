@@ -1,0 +1,6 @@
+# FICTIONAL DEMO DATA - Northwind Media deals tracker export 2026-11-30. Invented; not a real company.
+deal_id,deal_name,client,owner,stage,value_gbp,start_date,last_update
+D-001,Brightwater Spring Creator Campaign,Brightwater Running Co.,Priya Nair,Closed - delivered,48000,2026-03-02,2026-06-05
+D-002,Kestrel Kickoff Video Series,Kestrel Energy Drinks,Priya Nair,In delivery,120000,2026-07-01,2026-11-24
+D-003,Halden FC Matchday Package,Halden FC,Tom Reyes,In delivery,84000,2026-08-01,2026-11-27
+D-004,Brightwater Autumn Renewal,Brightwater Running Co.,Priya Nair,Proposal sent,36000,,2026-05-18
