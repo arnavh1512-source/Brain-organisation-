@@ -1,0 +1,28 @@
+I found 12 problems (5 high, 4 medium, 3 low) and 2 facts I'm not sure about. Of the 73 key facts, 63 match their sources.
+
+**Biggest errors (high):**
+- **Kestrel deal value:** the Kestrel series page says GBP 125,000, but the contract and the tracker both say GBP 120,000.
+- **Priya Nair's title:** the Brightwater page calls her "Senior Account Manager", but her email signature and the contract say "Account Director".
+- **Halden start date:** the Halden FC page says the package started on 2026-08-15, but the tracker and the Halden deal page say 2026-08-01.
+- **Kestrel 2027 budget:** the page gives GBP 400,000 with no source, and none of the files in `/sources` mention it.
+- **DEC-05 (in-house editing) has no date:** the source says it is only "agreed in principle", with no final date yet.
+
+**Medium:**
+- The Brightwater autumn renewal page was last checked on 2026-05-20, and the deal has had no update since 2026-05-18. That breaks the 14-day follow-up rule.
+- Lena Fischer's page has no links pointing to it.
+- Both unit pages cite the deals tracker for their client lists, but the tracker doesn't say which unit a client belongs to.
+
+**Low:**
+- The Sports Content Studio page says the in-house editing move is "under discussion"; the source says "agreed in principle".
+- DEC-05 rewords "the last two months" as "the two months before July 2026".
+- "Kestral" is misspelled on Priya's page.
+
+**Not sure:**
+- **Halden start date of 2026-08-01:** the sign-off notes only say "first home match in August", and the signed contract isn't in `/sources`.
+- **DEC-06 (no client data in AI tools):** the 2026-06-09 email refers to the "new" Kestrel contract, but that contract was signed on 2026-06-20.
+
+One problem with the log: the "Checked and fine" line at the end has a confusing and partly wrong breakdown (it mentions 74 facts). My edit to fix it was blocked by a permissions prompt. The correct line is: 63 of 73 facts matched; the other 10 are 7 key-fact findings, the unsourced Kestrel budget and 2 "not sure" items. I can apply that fix if you allow the edit.
+
+I didn't edit any Brain pages. Running the structural check script also wrote `logs/structural-2026-12-10.md`.
+
+Log: `logs/brain-check-2026-12-10.md`
