@@ -9,7 +9,7 @@ Finance Lead, shared by both business units. He looks after the deals tracker.
 
 ## Key facts
 - Job title: Finance Lead. (Source: sources/2026-01-12-email-org-update.md)
-- Added the "last update" column to the deals tracker after the 2026-03-04 pipeline review. (Source: sources/2026-03-04-notes-pipeline-review.md)
+- Given the action to add a "last update" column to the deals tracker, due 2026-03-11. (Source: sources/2026-03-04-notes-pipeline-review.md)
 - Attended the Halden FC sign-off on 2026-07-15. (Source: sources/2026-07-15-notes-halden-signoff.md)
 
 ## Links
